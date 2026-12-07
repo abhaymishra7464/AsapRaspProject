@@ -4,7 +4,7 @@ import os
 
 MODEL_PATH = "models/MobileNetSSD_deploy.caffemodel"
 CONFIG_PATH = "models/MobileNetSSD_deploy.prototxt"
-IMAGE_PATH = "input/image.jpg"
+IMAGE_PATH = "input/test.jpg"
 OUTPUT_PATH = "output/result.jpg"
 
 CLASSES = [
