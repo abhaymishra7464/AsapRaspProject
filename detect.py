@@ -112,3 +112,12 @@ print("--------------------------------")
 print("Detection completed!")
 print("Total objects detected:", count)
 print("Output saved at:", OUTPUT_PATH)
+
+
+
+cv2.imshow("MobileNet SSD - Object Detection", image)
+
+print("Press any key to close the image window.")
+
+cv2.waitKey(0)
+cv2.destroyAllWindows()
